@@ -1,8 +1,8 @@
 # Overview
 
-A [block transaction](#block-transaction) is the act of adding a [block](#block) to the [block chain](#block-chain).  This will contain some collection of [orders](#order) which represent the [chain of custody](#chain-of-custody) for some [item](#item) or [service](#service) type.
+A [block transaction](#block-transaction) is the act of adding a [block](#block) to the [blockchain](#blockchain).  This will contain some collection of [orders](#order) which represent the [chain of custody](#chain-of-custody) for some [item](#item) or [service](#service) type.
 
-The process of adding a [block](#block) to the [block chain](#block-chain) is managed by the [back end](back-end).  
+The process of adding a [block](#block) to the [blockchain](#blockchain) is managed by the [back end](back-end).  
 
 # Components
 
@@ -22,13 +22,13 @@ The process of adding a [block](#block) to the [block chain](#block-chain) is ma
 
 # Back End
 
-## Block Chain
+## Blockchain
 
 ### Block Transaction
 
 ---
 
-The [block transaction](#block-transaction) represents the [block](#block) to be added to the [block chain](#block-chain).
+The [block transaction](#block-transaction) represents the [block](#block) to be added to the [blockchain](#blockchain).
 
 The [block transaction](#block-transaction) has the following properties:
 
@@ -51,7 +51,7 @@ The [ID](#id-block-transaction) is the unique identifier for the [block transact
 
 ---
 
-The [index](#index) represents the position of the [block transaction](#block-transaction) in the [block chain](#block-chain).
+The [index](#index) represents the position of the [block transaction](#block-transaction) in the [blockchain](#blockchain).
 
 ### Timestamp Block Transaction
 
@@ -80,7 +80,7 @@ The [hash](#hash) value is the **hash** functional output of the following [bloc
 
 ---
 
-The [payload](#payload) holds the [data](#data) to be stored to the [block chain](#block-chain).
+The [payload](#payload) holds the [data](#data) to be stored to the [blockchain](#blockchain).
 
 The [payload](#payload) has the following properties:
 
@@ -106,7 +106,7 @@ The [timestamp](#timestamp-payload) marks the date and time of the [payload](#pa
 
 ---
 
-The [data](#data) holds the [order](#order) list to be stored to the [block chain](#block-chain).
+The [data](#data) holds the [order](#order) list to be stored to the [blockchain](#blockchain).
 
 The [data](#data) has the following properties:
 
@@ -132,7 +132,7 @@ The [timestamp](#timestamp-data) marks the date and time of the [data](#data) cr
 
 ---
 
-The [order](#order) is a collection of [items](#item) and / or [services](#service) to be stored to the [block chain](#block-chain).
+The [order](#order) is a collection of [items](#item) and / or [services](#service) to be stored to the [blockchain](#blockchain).
 
 The [order](#order) has the following properties:
 
